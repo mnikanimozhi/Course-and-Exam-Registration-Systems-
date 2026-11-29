@@ -1,7 +1,7 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
+# Reg No: 212225230126
+# Name: Kanimozhi K N
 # Date:
 
 
@@ -42,6 +42,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="1237" height="958" alt="Screenshot 2026-10-20 205845" src="https://github.com/user-attachments/assets/09210cf7-a77e-4dd0-af0a-2dc8b1aaa166" />
 
 
 
@@ -59,6 +60,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="937" height="657" alt="image" src="https://github.com/user-attachments/assets/e9afd018-a376-4092-8453-59939f6008f5" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -68,6 +70,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="747" height="713" alt="image" src="https://github.com/user-attachments/assets/ee09b140-ce35-4ff3-8cd4-51eb4c4ffc78" />
 
 
 # PACKAGE DIAGRAM:
@@ -81,6 +84,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="932" height="642" alt="image" src="https://github.com/user-attachments/assets/6547ef77-b5e9-4932-876e-bc41016f9328" />
 
 
 
@@ -98,6 +102,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="830" height="742" alt="image" src="https://github.com/user-attachments/assets/fe3c2700-93df-41df-9f2f-992641fcacd5" />
 
 
 
@@ -120,6 +125,7 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 
 
+<img width="931" height="781" alt="image" src="https://github.com/user-attachments/assets/ed90aade-8040-4294-9a6f-8511ba3a1e28" />
 
 
 
